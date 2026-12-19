@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SR ActiveLife</title>
+<meta name="description" content="Filtrado colaborativo para rutinas de ejercicio suave. Trabajo de grado de Paola Andrea Lenis Franco, Universidad del Valle.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><div class="ancho">
+  <h1>SR ActiveLife</h1>
+  <p class="bajada">Sugiere rutinas suaves a partir de lo que calificaron personas con un perfil parecido.</p>
+  <p class="credito">Trabajo de grado de <strong>Paola Andrea Lenis Franco</strong>, Universidad del Valle, sede Tuluá, 2021. Dirigido por Carlos Andrés Delgado Saavedra.</p>
+</div></header>
+<main class="ancho">
+<p class="caja"><strong>Demostración académica con personas y calificaciones inventadas.</strong> No es una recomendación médica. Si tiene una enfermedad del corazón, consulte a su médico antes de hacer ejercicio.</p>
+  <form id="perfil" class="caja"><h2>Perfil</h2><div class="campos">
+    <label>Edad, en años<input id="edad" type="number" min="18" max="90" value="63" required></label><label>Sexo<select id="sexo"><option>Mujer</option><option>Hombre</option></select></label>
+    <label>Peso, en kilogramos<input id="peso" type="number" min="35" max="180" value="70" required></label><label>Estatura, en centímetros<input id="estatura" type="number" min="130" max="210" value="160" required></label>
+    <label>Ritmo en reposo, latidos por minuto<input id="ritmo" type="number" min="40" max="130" value="76" required></label><label>Condición<select id="condicion"></select></label></div>
+    <p><button class="principal">Ver rutinas</button></p></form>
+  <p id="aviso" role="status"></p>
+  <div id="salida" hidden><h2 id="t-salida">Rutinas sugeridas</h2><p id="resumen"></p><p>Al calificar dos o más rutinas, la búsqueda de personas parecidas también usa esas notas.</p><ol id="rutinas"></ol><p><button type="button" id="quitar">Borrar mis notas</button></p>
+    <h2>Personas más parecidas</h2><p>La similitud es el coseno entre perfiles y llega hasta 1.</p><div class="desliza"><table><thead><tr><th>Persona</th><th class="n">Similitud</th><th class="n">Edad</th><th>Sexo</th><th class="n">Masa corporal</th><th class="n">Ritmo</th><th>Condición</th></tr></thead><tbody id="vecinos"></tbody></table></div></div>
+</main>
+<footer><div class="ancho">
+  <p>El perfil se usa solo dentro de esta página y no se guarda.</p>
+  <p><a href="https://github.com/cardel-trabajos-de-grado/C15-Backend">Servidor original</a> · <a href="https://github.com/cardel-trabajos-de-grado/C15-Frontend-TG">aplicación móvil original</a> · <a href="https://github.com/cardel-trabajos-de-grado/C15-activelife-web">Código de esta página</a> · <a href="https://cardel.github.io/proyectos.html">Otros trabajos dirigidos</a></p>
+</div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
